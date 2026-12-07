@@ -39,8 +39,6 @@ Principal Investigator. [Proposed for funding](https://zjnsf.kjt.zj.gov.cn/isp/s
 
 ## Publications
 
-- Liu, A., Nie, L., Yuan, L., **Chen, Q.**, et al. (2026). [Population-scale human genome assemblies reveal haplotype structure and natural selection at structurally complex loci](https://doi.org/10.64898/2026.12.02.769845). *bioRxiv*. Co-first author, listed fourth.
-
 See the [publications page](/publications/) for research articles, preprints and DOI links.
 
 ## Languages
